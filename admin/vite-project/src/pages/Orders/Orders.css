@@ -1,0 +1,8 @@
+.orders-page{padding:20px}
+.orders-card{background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:16px}
+.orders-card.error{background:#fef2f2;color:#991b1b}
+.orders-card h2{margin:0 0 12px}
+.orders-table{display:flex;flex-direction:column;gap:8px}
+.orders-header,.orders-row{display:grid;grid-template-columns:1.2fr 1.4fr 1.2fr 1fr 1fr;gap:8px;align-items:center}
+.orders-header{font-weight:600;color:#374151;border-bottom:1px solid #e5e7eb;padding-bottom:8px}
+.orders-row{padding:8px;border:1px solid #f3f4f6;border-radius:8px}
